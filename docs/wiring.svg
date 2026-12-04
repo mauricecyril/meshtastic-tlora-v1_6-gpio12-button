@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="860" viewBox="0 0 900 860" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="860" fill="#ffffff"/>
+  <text x="450" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#111">LILYGO T-LoRa V2.1-1.6 (T3 V1.6.1): button on IO12</text>
+  <text x="450" y="64" text-anchor="middle" font-size="15" fill="#444">Header pin numbers from the LILYGO T3_V1.6.1 schematic (connectors JP1 "L" and JP2 "R")</text>
+
+  <!-- board -->
+  <rect x="250" y="90" width="400" height="560" rx="18" fill="#1f5f3a" stroke="#0d3320" stroke-width="3"/>
+  <rect x="345" y="230" width="210" height="120" rx="6" fill="#0b0b0b" stroke="#555"/>
+  <text x="450" y="296" text-anchor="middle" font-size="15" fill="#bbb">0.96" OLED</text>
+  <rect x="360" y="400" width="180" height="140" rx="6" fill="#c9c9c9" stroke="#888"/>
+  <text x="450" y="465" text-anchor="middle" font-size="15" fill="#333">ESP32 / LoRa</text>
+  <text x="450" y="485" text-anchor="middle" font-size="13" fill="#333">module</text>
+
+  <!-- left header JP1 -->
+  <g font-size="14">
+    <text x="295" y="112" text-anchor="middle" fill="#fff" font-weight="bold">L (JP1)</text>
+    <text x="605" y="112" text-anchor="middle" fill="#fff" font-weight="bold">R (JP2)</text>
+  </g>
+  <g id="left" font-size="14">
+    <!-- 13 pins, y from 140 step 38 -->
+    <g fill="#d4af37" stroke="#7a5f10">
+      <circle cx="295" cy="140" r="9"/><circle cx="295" cy="178" r="9"/><circle cx="295" cy="216" r="9"/>
+      <circle cx="295" cy="254" r="9"/><circle cx="295" cy="292" r="9"/><circle cx="295" cy="330" r="9"/>
+      <circle cx="295" cy="368" r="9"/><circle cx="295" cy="406" r="9"/><circle cx="295" cy="444" r="9"/>
+      <circle cx="295" cy="482" r="9"/><circle cx="295" cy="520" r="9"/><circle cx="295" cy="558" r="9"/>
+      <circle cx="295" cy="596" r="9"/>
+    </g>
+    <g text-anchor="end" fill="#111">
+      <text x="230" y="145">1  5V</text>
+      <text x="230" y="183" font-weight="bold" fill="#1a1a1a">2  GND</text>
+      <text x="230" y="221">3  3V3</text>
+      <text x="230" y="259" font-weight="bold" fill="#1a1a1a">4  GND</text>
+      <text x="230" y="297">5  IO26</text>
+      <text x="230" y="335">6  IO33 (LoRa DIO1)</text>
+      <text x="230" y="373">7  IO32 (LoRa DIO2)</text>
+      <text x="230" y="411">8  IO19</text>
+      <text x="230" y="449">9  IO23 (RESET)</text>
+      <text x="230" y="487">10  IO22</text>
+      <text x="230" y="525">11  RXD (IO3)</text>
+      <text x="230" y="563">12  TXD (IO1)</text>
+      <text x="230" y="601">13  IO21</text>
+    </g>
+  </g>
+  <g id="right" font-size="14">
+    <g fill="#d4af37" stroke="#7a5f10">
+      <circle cx="605" cy="140" r="9"/><circle cx="605" cy="178" r="9"/><circle cx="605" cy="216" r="9"/>
+      <circle cx="605" cy="254" r="9"/><circle cx="605" cy="292" r="9"/><circle cx="605" cy="330" r="9"/>
+      <circle cx="605" cy="368" r="9"/><circle cx="605" cy="406" r="9"/><circle cx="605" cy="444" r="9"/>
+      <circle cx="605" cy="482" r="9"/><circle cx="605" cy="520" r="9"/><circle cx="605" cy="558" r="9"/>
+      <circle cx="605" cy="596" r="9"/>
+    </g>
+    <g fill="#111">
+      <text x="670" y="145">1  IO25 (LED)</text>
+      <text x="670" y="183">2  IO4</text>
+      <text x="670" y="221">3  IO0 (BOOT)</text>
+      <text x="670" y="259">4  IO2</text>
+      <text x="670" y="297">5  IO15</text>
+      <text x="670" y="335">6  IO13</text>
+      <text x="670" y="373" font-weight="bold" fill="#c0392b">7  IO12  ← button</text>
+      <text x="670" y="411">8  IO14</text>
+      <text x="670" y="449">9  IO35 (battery)</text>
+      <text x="670" y="487">10  IO34</text>
+      <text x="670" y="525">11  RST / EN</text>
+      <text x="670" y="563">12  IO39 (S_VN)</text>
+      <text x="670" y="601">13  IO36 (S_VP)</text>
+    </g>
+  </g>
+
+  <!-- highlight pins -->
+  <circle cx="605" cy="368" r="14" fill="none" stroke="#e74c3c" stroke-width="4"/>
+  <circle cx="295" cy="178" r="14" fill="none" stroke="#2980b9" stroke-width="4"/>
+  <circle cx="295" cy="254" r="14" fill="none" stroke="#2980b9" stroke-width="3" stroke-dasharray="5 4"/>
+
+  <!-- button -->
+  <g transform="translate(450,730)">
+    <rect x="-55" y="-28" width="110" height="56" rx="8" fill="#eee" stroke="#333" stroke-width="2"/>
+    <circle cx="0" cy="0" r="17" fill="#333"/>
+    <text x="0" y="50" text-anchor="middle" font-size="14" fill="#111">momentary push button</text>
+  </g>
+  <!-- wires (drawn inside the board outline so they don't cover labels) -->
+  <path d="M 295 178 H 330 V 730 H 395" fill="none" stroke="#2c3e50" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 605 368 H 575 V 730 H 505" fill="none" stroke="#e74c3c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="322" y="690" text-anchor="end" font-size="13" font-weight="bold" fill="#2c3e50">GND</text>
+  <text x="583" y="690" font-size="13" font-weight="bold" fill="#c0392b">IO12</text>
+
+  
+  <text x="450" y="808" text-anchor="middle" font-size="13" fill="#333">Any GND pin works (L2 or L4). No resistor needed: the firmware turns on the internal pull-up.</text>
+  <text x="450" y="830" text-anchor="middle" font-size="13" fill="#333">Pin numbers and names come from the schematic. Which end pin 1 is on may differ: go by the labels printed on your board.</text>
+  <text x="450" y="850" text-anchor="middle" font-size="12" fill="#777">Not to scale.</text>
+</svg>

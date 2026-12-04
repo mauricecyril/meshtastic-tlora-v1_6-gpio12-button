@@ -1,0 +1,19 @@
+diff --git a/variants/esp32/tlora_v2_1_16/variant.h b/variants/esp32/tlora_v2_1_16/variant.h
+index 27d2fb5..4b28acd 100644
+--- a/variants/esp32/tlora_v2_1_16/variant.h
++++ b/variants/esp32/tlora_v2_1_16/variant.h
+@@ -5,6 +5,14 @@
+ // ratio of voltage divider = 2.0 (R42=100k, R43=100k)
+ #define ADC_MULTIPLIER 2
+ 
++// User button: momentary switch between GPIO12 and GND (active low, internal pull-up).
++// GPIO12 is the ESP32 MTDI strapping pin; a button to GND can only pull it LOW, which selects
++// the normal 3.3V flash voltage, so holding it during reset is harmless.
++#ifndef BUTTON_PIN
++#define BUTTON_PIN 12
++#endif
++#define BUTTON_NEED_PULLUP
++
+ #define I2C_SDA 21 // I2C pins for this board
+ #define I2C_SCL 22
+ 
