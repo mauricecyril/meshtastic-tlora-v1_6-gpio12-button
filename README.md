@@ -4,7 +4,7 @@
 > **AI-assisted / "vibe coded".** Everything here (the patch, the build, the helper
 > script and these instructions) was produced with the help of an AI coding assistant.
 > It may contain mistakes. The prebuilt firmware was flashed and booted on one
-> T-LoRa 1.6.1 (button presses not yet confirmed at the time of writing), but the helper script `mtbutton.sh` is **untested beyond one
+> T-LoRa 1.6.1 and the button works on it, but the helper script `mtbutton.sh` is **untested beyond one
 > machine**. This is **not** an official Meshtastic project. Use it at your own risk,
 > and keep a way to reflash stock firmware handy.
 
